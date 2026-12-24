@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-23T22:04:51+05:30",
+  "exported_at": "2026-12-24T22:04:52+05:30",
   "total_yes_records": 130,
   "kavu_list": [
     {
@@ -49,8 +49,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.982460112824848,
+      "lng": 75.4021816210748,
+      "geo_type": "exact",
+      "map_coord": "11.982460112824848, 75.4021816210748"
     },
     {
       "kavu_id": "kav_0001",
@@ -99,8 +102,11 @@
       "theekuttichathan": "",
       "image_url_en": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/Notice/queue/1796178669438_8ebb_queue_notice.jpg",
       "image_url_hi": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/theyyam-notices/queue/1796258274356_e38b_queue_notice.jpg",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9850165,
+      "lng": 75.3636176,
+      "geo_type": "exact",
+      "map_coord": "11.985310347151152, 75.36355322276317"
     },
     {
       "kavu_id": "kav_0002",
@@ -149,8 +155,11 @@
       "theekuttichathan": "",
       "image_url_en": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/Notice/queue/1796178669438_8ebb_queue_notice.jpg",
       "image_url_hi": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/theyyam-notices/queue/1796258274356_e38b_queue_notice.jpg",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9850165,
+      "lng": 75.3636176,
+      "geo_type": "exact",
+      "map_coord": "11.985310347151152, 75.36355322276318"
     },
     {
       "kavu_id": "kav_0003",
@@ -199,8 +208,11 @@
       "theekuttichathan": "",
       "image_url_en": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/Notice/queue/1796178669438_8ebb_queue_notice.jpg",
       "image_url_hi": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/theyyam-notices/queue/1796258274356_e38b_queue_notice.jpg",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9850165,
+      "lng": 75.3636176,
+      "geo_type": "exact",
+      "map_coord": "11.985310347151152, 75.36355322276319"
     },
     {
       "kavu_id": "kav_0004",
@@ -249,8 +261,11 @@
       "theekuttichathan": "",
       "image_url_en": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/Notice/queue/1796178669438_8ebb_queue_notice.jpg",
       "image_url_hi": "https://raw.githubusercontent.com/theyyamwiki/theyyam-calendar/main/theyyam-notices/queue/1796258274356_e38b_queue_notice.jpg",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9850165,
+      "lng": 75.3636176,
+      "geo_type": "exact",
+      "map_coord": "11.985310347151152, 75.36355322276320"
     },
     {
       "kavu_id": "kav_0006",
@@ -299,8 +314,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "approx",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0008",
@@ -349,8 +367,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0015",
@@ -399,8 +420,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "https://www.keralatheyyam.com/kannur-thaliparamba-poovam-kooveri-vallikkadavu-puthiya-bhagavathi-kshetram/",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0017",
@@ -449,8 +473,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0019",
@@ -499,8 +526,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9988469,
+      "lng": 75.3150284,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0021",
@@ -549,8 +579,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0022",
@@ -599,8 +632,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.2972133,
+      "lng": 75.1453617,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0024",
@@ -649,8 +685,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.4301776,
+      "lng": 75.0594333,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0026",
@@ -699,8 +738,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1091613,
+      "lng": 75.2137468,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0027",
@@ -749,8 +791,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1408229,
+      "lng": 75.3730992,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0028",
@@ -799,8 +844,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0646698,
+      "lng": 75.4214654,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0033",
@@ -849,8 +897,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.9029997,
+      "lng": 75.5796531,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0035",
@@ -899,8 +950,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0037",
@@ -949,8 +1003,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.8870263,
+      "lng": 75.5030707,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0038",
@@ -999,8 +1056,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9210091,
+      "lng": 75.3444883,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0041",
@@ -1049,8 +1109,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0043",
@@ -1099,8 +1162,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.2458626,
+      "lng": 75.4866039,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0047",
@@ -1149,8 +1215,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0048",
@@ -1199,8 +1268,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0050",
@@ -1249,8 +1321,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0051",
@@ -1299,8 +1374,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0052",
@@ -1349,8 +1427,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0054",
@@ -1399,8 +1480,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0055",
@@ -1449,8 +1533,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.2635976,
+      "lng": 75.3240319,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0057",
@@ -1499,8 +1586,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0058",
@@ -1549,8 +1639,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.0896789,
+      "lng": 75.2106147,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0059",
@@ -1599,8 +1692,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0063",
@@ -1649,8 +1745,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.080594,
+      "lng": 75.62417099999999,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0064",
@@ -1699,8 +1798,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.7154286,
+      "lng": 75.636505,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0065",
@@ -1749,8 +1851,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0067",
@@ -1799,8 +1904,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.1545479,
+      "lng": 75.2282983,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0072",
@@ -1849,8 +1957,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0073",
@@ -1899,8 +2010,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.6360215,
+      "lng": 75.5783328,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0076",
@@ -1949,8 +2063,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0078",
@@ -1999,8 +2116,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0079",
@@ -2049,8 +2169,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0080",
@@ -2099,8 +2222,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0083",
@@ -2149,8 +2275,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9695195,
+      "lng": 75.3625158,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0084",
@@ -2199,8 +2328,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0129",
@@ -2249,8 +2381,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.010644,
+      "lng": 75.3201826,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0166",
@@ -2299,8 +2434,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.0001657,
+      "lng": 75.3290048,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0286",
@@ -2349,8 +2487,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0326",
@@ -2399,8 +2540,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0501",
@@ -2449,8 +2593,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0509",
@@ -2499,8 +2646,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 12.1984219,
+      "lng": 75.1978241,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0534",
@@ -2549,8 +2699,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "approx",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0535",
@@ -2599,8 +2752,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "approx",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0538",
@@ -2649,8 +2805,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1242954,
+      "lng": 75.1776749,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0539",
@@ -2699,8 +2858,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.58988,
+      "lng": 75.6258802,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0564",
@@ -2749,8 +2911,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10002",
@@ -2799,8 +2964,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10003",
@@ -2849,8 +3017,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.7872181,
+      "lng": 75.5596217,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10006",
@@ -2899,8 +3070,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10008",
@@ -2949,8 +3123,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10011",
@@ -2999,8 +3176,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10012",
@@ -3049,8 +3229,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": ""
+      "upload_gh": "",
+      "lat": 11.8915641,
+      "lng": 75.420621,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10014",
@@ -3099,8 +3282,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0085",
@@ -3149,8 +3335,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10018",
@@ -3199,8 +3388,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 10.7490916,
+      "lng": 76.4289224,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10017",
@@ -3249,8 +3441,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10016",
@@ -3299,8 +3494,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0086",
@@ -3349,8 +3547,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.7579964,
+      "lng": 75.4873906,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10013",
@@ -3399,8 +3600,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1575487,
+      "lng": 75.3881257,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0090",
@@ -3449,8 +3653,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0092",
@@ -3499,8 +3706,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1614845,
+      "lng": 75.2240261,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0093",
@@ -3549,8 +3759,11 @@
       "theekuttichathan": "yes",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0392117,
+      "lng": 75.2702787,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10021",
@@ -3599,8 +3812,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0091",
@@ -3649,8 +3865,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0094",
@@ -3699,8 +3918,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0111",
@@ -3749,8 +3971,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0875466,
+      "lng": 75.2323039,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10022",
@@ -3799,8 +4024,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0358072,
+      "lng": 75.2961173,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0104",
@@ -3849,8 +4077,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0106",
@@ -3899,8 +4130,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9321486,
+      "lng": 75.4013808,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0109",
@@ -3949,8 +4183,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.7593194,
+      "lng": 75.4875045,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0112",
@@ -3999,8 +4236,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.3092561,
+      "lng": 75.1018317,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0107",
@@ -4049,8 +4289,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.1134479,
+      "lng": 75.3924628,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0105",
@@ -4099,8 +4342,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9746032,
+      "lng": 75.3070831,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0114",
@@ -4149,8 +4395,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9123252,
+      "lng": 75.3716483,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0113",
@@ -4199,8 +4448,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.7482394,
+      "lng": 75.4973817,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0122",
@@ -4249,8 +4501,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.5608016,
+      "lng": 75.6718526,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0121",
@@ -4299,8 +4554,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.5451882,
+      "lng": 75.6287011,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10081",
@@ -4349,8 +4607,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0130",
@@ -4399,8 +4660,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0115",
@@ -4449,8 +4713,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.953951,
+      "lng": 75.3921662,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0124",
@@ -4499,8 +4766,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9241618,
+      "lng": 75.5328194,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0126",
@@ -4549,8 +4819,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.218599,
+      "lng": 75.1543218,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0123",
@@ -4599,8 +4872,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0125",
@@ -4649,8 +4925,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.876504,
+      "lng": 75.4041903,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10007",
@@ -4699,8 +4978,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9621667,
+      "lng": 75.6941597,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0118",
@@ -4749,8 +5031,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.6228789,
+      "lng": 75.6383425,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0127",
@@ -4799,8 +5084,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9628293,
+      "lng": 75.3947251,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10005",
@@ -4849,8 +5137,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10086",
@@ -4899,8 +5190,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0223",
@@ -4949,8 +5243,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.85181155343182,
+      "lng": 75.40079862208911,
+      "geo_type": "exact",
+      "map_coord": "11.85181155343182, 75.40079862208911"
     },
     {
       "kavu_id": "kav_0225",
@@ -4999,8 +5296,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.306193681479966,
+      "lng": 75.14556769140397,
+      "geo_type": "exact",
+      "map_coord": "12.306193681479966, 75.14556769140397"
     },
     {
       "kavu_id": "kav_0226",
@@ -5049,8 +5349,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.061487669769884,
+      "lng": 75.25322599140398,
+      "geo_type": "exact",
+      "map_coord": "12.061487669769884, 75.25322599140398"
     },
     {
       "kavu_id": "kav_0227",
@@ -5099,8 +5402,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0228",
@@ -5149,8 +5455,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10083",
@@ -5199,8 +5508,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0230",
@@ -5249,8 +5561,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.858095946783765,
+      "lng": 75.5799255779109,
+      "geo_type": "exact",
+      "map_coord": "11.858095946783765, 75.5799255779109"
     },
     {
       "kavu_id": "kav_0231",
@@ -5299,8 +5614,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.224179710289778,
+      "lng": 75.31567769140399,
+      "geo_type": "exact",
+      "map_coord": "12.224179710289778, 75.31567769140399"
     },
     {
       "kavu_id": "kav_0232",
@@ -5349,8 +5667,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0235",
@@ -5399,8 +5720,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10082",
@@ -5449,8 +5773,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0238",
@@ -5499,8 +5826,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.81046509364975,
+      "lng": 75.4654107220891,
+      "geo_type": "exact",
+      "map_coord": "11.81046509364975, 75.4654107220891"
     },
     {
       "kavu_id": "kav_10050",
@@ -5549,8 +5879,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0239",
@@ -5599,8 +5932,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.119908007917866,
+      "lng": 75.21787469140399,
+      "geo_type": "exact",
+      "map_coord": "12.119908007917866, 75.21787469140399"
     },
     {
       "kavu_id": "kav_10085",
@@ -5649,8 +5985,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0242",
@@ -5699,8 +6038,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.069550904430356,
+      "lng": 75.55901762763753,
+      "geo_type": "exact",
+      "map_coord": "12.069550904430356, 75.55901762763753"
     },
     {
       "kavu_id": "kav_0244",
@@ -5714,7 +6056,7 @@
       "description": "",
       "status": "yes",
       "contact_no": "",
-      "googlemap_link": "https://share.google/RMsklmge6CjJYY3yL",
+      "googlemap_link": "https://maps.app.goo.gl/keTswgrx7nbbxtzA9",
       "image_url": "https://res.cloudinary.com/zcz1nnl9/image/upload/v1795240742/cheemeni-pothavoor-sri-meledeth-poomala-bhagavathi-kshethram-mundya.webp",
       "kavu_name_e": "Pothavoor Sree Meledath Poomala Bhagavathi Kavu Mundya",
       "place_e": "Cheemeni",
@@ -5749,8 +6091,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.267133176925645,
+      "lng": 75.22937098822821,
+      "geo_type": "exact",
+      "map_coord": "12.267133176925645, 75.22937098822821"
     },
     {
       "kavu_id": "kav_10087",
@@ -5799,8 +6144,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0247",
@@ -5849,8 +6197,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0248",
@@ -5899,8 +6250,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.255097235409917,
+      "lng": 75.28749166626729,
+      "geo_type": "exact",
+      "map_coord": "12.255097235409917, 75.28749166626729"
     },
     {
       "kavu_id": "kav_0250",
@@ -5949,8 +6303,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0251",
@@ -5999,8 +6356,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.865365140264947,
+      "lng": 75.5133140220891,
+      "geo_type": "exact",
+      "map_coord": "11.865365140264947, 75.5133140220891"
     },
     {
       "kavu_id": "kav_0257",
@@ -6049,8 +6409,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.302902820047093,
+      "lng": 75.10109235092473,
+      "geo_type": "exact",
+      "map_coord": "12.302902820047093, 75.10109235092473"
     },
     {
       "kavu_id": "kav_10090",
@@ -6064,7 +6427,7 @@
       "description": "",
       "status": "yes",
       "contact_no": "",
-      "googlemap_link": "https://share.google/L9D2DLjGrfmwNtSSQ",
+      "googlemap_link": "https://maps.app.goo.gl/KaKGBciuxhYAe7Q29",
       "image_url": "https://res.cloudinary.com/zcz1nnl9/image/upload/v1795240742/kanhangad-sri-mannyott-devalayalam.webp",
       "kavu_name_e": "Kanhangad Sri Mannyott Devalayam",
       "place_e": "Kanhangad",
@@ -6099,8 +6462,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.302934255337394,
+      "lng": 75.10113526188611,
+      "geo_type": "exact",
+      "map_coord": "12.302934255337394, 75.10113526188611"
     },
     {
       "kavu_id": "kav_0262",
@@ -6114,7 +6480,7 @@
       "description": "മൂവാണ്ട് കളിയാട്ടം.",
       "status": "yes",
       "contact_no": "",
-      "googlemap_link": "https://www.google.com/maps?cid=15798295582726304248",
+      "googlemap_link": "https://maps.app.goo.gl/GG8srcKn7TCFmvhk9",
       "image_url": "https://res.cloudinary.com/zcz1nnl9/image/upload/v1795240742/puliyannur-sree-puthiyarayakkal-bhagavathi-kshethram.webp",
       "kavu_name_e": "Puliyannur Sree Puthiyarayakkal Bhagavathi Kshetram",
       "place_e": "Puliyannur",
@@ -6149,8 +6515,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.270810502584695,
+      "lng": 75.24413554907527,
+      "geo_type": "exact",
+      "map_coord": "12.270810502584695, 75.24413554907527"
     },
     {
       "kavu_id": "kav_0263",
@@ -6164,7 +6533,7 @@
       "description": "",
       "status": "yes",
       "contact_no": "",
-      "googlemap_link": "https://www.google.com/maps?cid=18433757783882178719",
+      "googlemap_link": "https://maps.app.goo.gl/RJRwycSTJib3ENsVA",
       "image_url": "",
       "kavu_name_e": "Keezhunna Sree Muchilottu Bhagavathi Kavu",
       "place_e": "Keezhunna",
@@ -6199,8 +6568,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.827926594580966,
+      "lng": 75.42016722461089,
+      "geo_type": "exact",
+      "map_coord": "11.827926594580966, 75.42016722461089"
     },
     {
       "kavu_id": "kav_0264",
@@ -6214,7 +6586,7 @@
       "description": "കളിയാട്ട മഹോത്സവം.",
       "status": "yes",
       "contact_no": "",
-      "googlemap_link": "https://www.google.com/maps?cid=7033463610492859474",
+      "googlemap_link": "https://maps.app.goo.gl/va1RUrpj14CLFFLp7",
       "image_url": "https://res.cloudinary.com/zcz1nnl9/image/upload/v1795240742/payyannur-mambalam-sree-bhagavathi-kshethram.webp",
       "kavu_name_e": "Payyannur Mambalam Sree Bhagavathi Kshetram",
       "place_e": "Mambalam",
@@ -6249,8 +6621,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0923211,
+      "lng": 75.2001045,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_10088",
@@ -6299,8 +6674,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.302902820047093,
+      "lng": 75.10109235092473,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0267",
@@ -6349,8 +6727,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0224352,
+      "lng": 75.3878794,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0100",
@@ -6399,8 +6780,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 11.9717053,
+      "lng": 75.4227614,
+      "geo_type": "exact",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0950",
@@ -6449,8 +6833,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": "",
+      "lng": "",
+      "geo_type": "",
+      "map_coord": ""
     },
     {
       "kavu_id": "kav_0801",
@@ -6499,8 +6886,11 @@
       "theekuttichathan": "",
       "image_url_en": "",
       "image_url_hi": "",
-      "site link": "",
-      "upload_gh": false
+      "upload_gh": false,
+      "lat": 12.0008958,
+      "lng": 75.6262966,
+      "geo_type": "exact",
+      "map_coord": ""
     }
   ]
 }
